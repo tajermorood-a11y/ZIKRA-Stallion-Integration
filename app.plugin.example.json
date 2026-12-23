@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "plugins": [
+      [
+        "expo-stallion-plugin",
+        {
+          "projectId": "YOUR_STALLION_STAGING_PROJECT_ID",
+          "appToken": "YOUR_STALLION_STAGING_APP_TOKEN"
+        }
+      ]
+    ]
+  }
+}
