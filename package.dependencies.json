@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "react-native-stallion": "2.3.0"
+  },
+  "devDependencies": {
+    "expo-stallion-plugin": "1.0.4"
+  }
+}
